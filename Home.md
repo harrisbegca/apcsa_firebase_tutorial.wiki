@@ -1,0 +1,2 @@
+# Did something break?
+Considering how often Firebase changes, it's very possible something in my tutorial doesn't work anymore. If this is the case, or I forget to account for something in particular, please let me know through the issues page.
